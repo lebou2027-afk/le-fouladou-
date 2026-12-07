@@ -1,4 +1,8 @@
-<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Quincaillerie Le Fouladou</title>
+<!DOCTYPE html><html lang="fr"><head>
+  <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0B3D2E">
+<link rel="apple-touch-icon" href="icon-192.png">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Quincaillerie Le Fouladou</title>
 <style>
 :root{--navy:#0d5f7a;--navy2:#04293a;--gold:#aeb6bd;--gold2:#e6eaed;--bg:#f3f7f9;--card:#fff;--tx:#0a1a22;--mut:#1f3a45;--bd:#8aa0ab;--red:#c0392b;--grn:#1e8e5a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 *{box-sizing:border-box}html{color-scheme:light}body{margin:0;white-space:nowrap;background:var(--bg);color:var(--tx);font:800 17px/1.5 "Segoe UI",Roboto,Arial,sans-serif}
@@ -354,4 +358,10 @@ return `<div class="card" style="margin-top:16px"><h3 style="margin-top:0">‚òÅÔ∏
 if(SY.on){syS('busy');setTimeout(syncNow,800);setTimeout(syRtStart,1500)}
 
 draw();
-</script></body></html>
+</script></body>
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('sw.js');
+}
+</script>
+</html>
