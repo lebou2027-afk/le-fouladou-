@@ -1,0 +1,24 @@
+{
+  "name": "Quincaillerie Le Fouladou",
+  "short_name": "Le Fouladou",
+  "description": "Vente de matériaux de construction - Quincaillerie Le Fouladou",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0B3D2E",
+  "theme_color": "#0B3D2E",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
